@@ -31,7 +31,12 @@ html {
 
 body {
   margin: 0;
-  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-family:
+    "Inter",
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
   font-weight: 400;
   font-size: 17px;
   line-height: 1.6;
@@ -143,7 +148,6 @@ img {
 .site-header {
   background: var(--black);
   border-bottom: 1px solid var(--line);
-
 }
 
 .site-header .container {
@@ -170,7 +174,13 @@ img {
   width: 34px;
   height: 34px;
   border-radius: 10px;
-  background: linear-gradient(135deg, var(--orange) 0%, var(--orange) 50%, var(--ink) 50%, var(--ink) 100%);
+  background: linear-gradient(
+    135deg,
+    var(--orange) 0%,
+    var(--orange) 50%,
+    var(--ink) 50%,
+    var(--ink) 100%
+  );
 }
 
 .nav-links {
@@ -221,8 +231,6 @@ nav ul {
   flex: 1 1 auto; /* Grow/shrink as needed */
 }
 
-
-
 /* Home hero */
 
 .hero {
@@ -235,7 +243,7 @@ nav ul {
   display: flex;
   align-items: column;
   gap: 56px;
-  flex-direction:column;
+  flex-direction: column;
   text-align: left;
   margin: 0 auto;
   width: 100%;
@@ -342,7 +350,7 @@ nav ul {
 }
 
 .check-list li::before {
-  content: '';
+  content: "";
   position: absolute;
   left: 0;
   top: 6px;
@@ -403,13 +411,14 @@ nav ul {
   aspect-ratio: 4 / 3;
   object-fit: cover;
   border-radius: var(--radius);
+  loading="lazy"
 }
 
 /* Playbook */
 
 .playbook-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
   gap: 28px;
 }
 
@@ -433,6 +442,8 @@ nav ul {
   width: 100%;
   aspect-ratio: 16 / 10;
   object-fit: cover;
+  loading="lazy";
+
 }
 
 .card-body {
@@ -461,7 +472,7 @@ nav ul {
 }
 
 .icon-dot::after {
-  content: '';
+  content: "";
   position: absolute;
   inset: 13px;
   border-radius: 50%;
@@ -482,6 +493,7 @@ nav ul {
   width: 100%;
   aspect-ratio: 21 / 8;
   object-fit: cover;
+  loading="lazy";
 }
 
 .cta-body {
@@ -804,8 +816,13 @@ nav ul {
   }
 }
 @media (max-width: 768px) {
-  .header { padding: 10px; }
-  .logo { max-width: 80px; margin-right: 20px; }
+  .header {
+    padding: 10px;
+  }
+  .logo {
+    max-width: 80px;
+    margin-right: 20px;
+  }
 }
 @media (max-width: 768px) {
   nav ul {
@@ -853,7 +870,7 @@ nav ul {
 }
 
 .nav-links a:hover,
-.nav-links a[aria-current='page'] {
+.nav-links a[aria-current="page"] {
   color: var(--orange-dark);
 }
 
@@ -868,7 +885,7 @@ nav ul {
 }
 
 .site-header--home .nav-links a:hover,
-.site-header--home .nav-links a[aria-current='page'] {
+.site-header--home .nav-links a[aria-current="page"] {
   color: var(--orange);
 }
 
@@ -937,33 +954,22 @@ nav ul {
   }
 }
 @media (max-width: 768px) {
-
   .playbook-grid,
-
   .card-grid {
-
     grid-template-columns: repeat(2, 1fr);
 
     gap: 20px;
-
   }
-
 }
 
 @media (max-width: 480px) {
-
   .playbook-grid,
-
   .card-grid {
-
     grid-template-columns: 1fr;
-
   }
 
   .card-body {
-
     padding: 20px;
-
   }
 }
 @media (max-width: 768px) {
