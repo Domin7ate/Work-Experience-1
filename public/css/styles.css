@@ -411,7 +411,6 @@ nav ul {
   aspect-ratio: 4 / 3;
   object-fit: cover;
   border-radius: var(--radius);
-  loading="lazy"
 }
 
 /* Playbook */
@@ -442,8 +441,6 @@ nav ul {
   width: 100%;
   aspect-ratio: 16 / 10;
   object-fit: cover;
-  loading="lazy";
-
 }
 
 .card-body {
@@ -493,7 +490,6 @@ nav ul {
   width: 100%;
   aspect-ratio: 21 / 8;
   object-fit: cover;
-  loading="lazy";
 }
 
 .cta-body {
@@ -990,4 +986,19 @@ nav ul {
   .footer-bottom {
     text-align: center;
   }
+}
+@font-face {
+  font-display: swap; 
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../fonts/inter-v20-latin-regular.woff2') format('woff2'); 
+
+  @font-face {
+  font-display: swap; 
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  src: url('../fonts/inter-v20-latin-700.woff2') format('woff2'); 
+}
 }
