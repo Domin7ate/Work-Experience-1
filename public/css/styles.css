@@ -12,7 +12,6 @@
   --line: #e4d8c8;
   --radius: 14px;
 }
-
 *,
 *::before,
 *::after {
@@ -828,7 +827,7 @@ nav ul {
   }
 }
 @media (max-width: 768px) {
-  .nav-links {
+  .site-header--home .nav-links {
     flex-direction: row;
     gap: 1rem;
   }
@@ -843,7 +842,7 @@ nav ul {
   }
 }
 @media (max-width: 767px) {
-  .nav-links {
+  .site-header--home .nav-links {
     flex-direction: column;
     align-items: flex-start;
     padding: 10px;
@@ -886,7 +885,6 @@ nav ul {
 }
 
 @media (max-width: 768px) {
-  .site-header .container,
   .site-header--home .container {
     flex-wrap: wrap;
     position: relative;
@@ -911,7 +909,7 @@ nav ul {
     color: var(--orange);
   }
 
-  .nav-links {
+  .site-header--home .nav-links {
     display: none;
     position: absolute;
     top: 100%;
@@ -988,17 +986,31 @@ nav ul {
   }
 }
 @font-face {
-  font-display: swap; 
-  font-family: 'Inter';
+  font-display: swap;
+  font-family: "Inter";
   font-style: normal;
   font-weight: 400;
-  src: url('../fonts/inter-v20-latin-regular.woff2') format('woff2'); 
+  src: url("../fonts/inter-v20-latin-regular.woff2") format("woff2");
 
   @font-face {
-  font-display: swap; 
-  font-family: 'Inter';
-  font-style: normal;
-  font-weight: 700;
-  src: url('../fonts/inter-v20-latin-700.woff2') format('woff2'); 
+    font-display: swap;
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 700;
+    src: url("../fonts/inter-v20-latin-700.woff2") format("woff2");
+  }
 }
+@media (max-width: 768px) {
+  .hero-inner {
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 32px;
+  }
+
+  .hero-text,
+  .hero-media {
+    width: 100%;
+    min-width: 0;
+    flex: none;
+  }
 }
