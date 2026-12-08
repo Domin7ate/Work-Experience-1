@@ -182,7 +182,7 @@ img {
   );
 }
 
-.nav-links {
+.site-header--home .nav-links {
   display: flex;
   align-items: center;
   flex-wrap: nowrap;
@@ -213,7 +213,7 @@ img {
 .nav-btn:hover {
   background-color: var(--orange-dark);
 }
-nav ul {
+.site-header--home nav ul {
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -847,16 +847,16 @@ nav ul {
     align-items: flex-start;
     padding: 10px;
   }
-  .nav-links li {
+  .site-header--home .nav-links li {
     width: 100%;
     margin-bottom: 5px;
   }
 }
-.nav-links li {
+.site-header--home .nav-links li {
   flex-shrink: 0;
 }
 
-.nav-links a {
+.site-header--home .nav-links a {
   display: block;
   padding: 20px 16px;
   color: var(--ink);
@@ -864,12 +864,12 @@ nav ul {
   white-space: nowrap;
 }
 
-.nav-links a:hover,
-.nav-links a[aria-current="page"] {
+.site-header--home .nav-links a:hover,
+.site-header--home .nav-links a[aria-current="page"] {
   color: var(--orange-dark);
 }
 
-.nav-links .btn {
+.site-header--home .nav-links .btn {
   margin-left: 12px;
   padding: 10px 20px;
   color: var(--white);
@@ -928,16 +928,16 @@ nav ul {
     border-bottom-color: rgba(255, 255, 255, 0.12);
   }
 
-  .nav-links li {
+  .site-header--home .nav-links li {
     width: 100%;
   }
 
-  .nav-links a {
+  .site-header--home .nav-links a {
     padding: 12px 0;
     white-space: normal;
   }
 
-  .nav-links .btn {
+  .site-header--home .nav-links .btn {
     margin-left: 0;
     margin-top: 8px;
     text-align: center;
