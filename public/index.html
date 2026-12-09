@@ -16,23 +16,14 @@
         <a class="logo" href="index.html"
           ><span class="logo-mark"></span>Calico Media</a
         >
-        <nav class="navbar" aria-label="Main">
-          <input
-            type="checkbox"
-            id="nav-toggle"
-            class="nav-toggle"
-            aria-label="Toggle navigation"
-          />
-          <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true"
-            >☰</label
-          >
-
+        <nav aria-label="Main">
           <ul class="nav-links">
             <li><a href="#playbook">Growth playbook</a></li>
             <li><a href="features.html">Features</a></li>
             <li><a href="pricing.html">Pricing</a></li>
             <li><a href="about.html">About</a></li>
             <li><a href="contact.html">Contact</a></li>
+            <li><a class="btn" href="contact.html">Book a demo</a></li>
           </ul>
         </nav>
       </div>
@@ -65,7 +56,9 @@
                 images/hero-weekly-plan-400.jpg 400w,
                 images/hero-weekly-plan-700.jpg 700w
               "
-              sizes="(max-width: 400px) 100vw, 700px"
+              sizes="(max-width: 768px) calc(100vw - 48px),
+       (max-width: 1200px) calc(50vw - 24px),
+       576px"
               alt="A business owner at her desk with a laptop and an open planner"
             />
           </div>
@@ -187,7 +180,10 @@
                   images/playbook-reviews-400.jpg 400w,
                   images/playbook-reviews-700.jpg 700w
                 "
-                sizes="(max-width: 400px) 100vw, 700px"
+                sizes="(max-width: 675px) calc(100vw - 48px),
+       (max-width: 1003px) calc(50vw - 38px),
+       (max-width: 1200px) calc((100vw - 104px) / 3),
+       366px"
                 alt="A customer typing a review on their phone"
                 loading="lazy"
               />
@@ -207,7 +203,10 @@
                   images/playbook-referrals-400.jpg 400w,
                   images/playbook-referrals-700.jpg 700w
                 "
-                sizes="(max-width: 400px) 100vw, 700px"
+                sizes="(max-width: 675px) calc(100vw - 48px),
+       (max-width: 1003px) calc(50vw - 38px),
+       (max-width: 1200px) calc((100vw - 104px) / 3),
+       366px"
                 alt="A group class stretching together in a yoga studio"
                 loading="lazy"
               />
@@ -227,7 +226,10 @@
                   images/playbook-rebooking-400.jpg 400w,
                   images/playbook-rebooking-700.jpg 700w
                 "
-                sizes="(max-width: 400px) 100vw, 700px"
+                sizes="(max-width: 675px) calc(100vw - 48px),
+       (max-width: 1003px) calc(50vw - 38px),
+       (max-width: 1200px) calc((100vw - 104px) / 3),
+       366px"
                 alt="A customer at the front desk booking her next visit"
                 loading="lazy"
               />
